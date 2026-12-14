@@ -54,4 +54,4 @@ Open the notebooks in Google Colab with a GPU runtime. Run Transformer data load
 ## Sources
 - [Keras Transformer time-series classification example](https://keras.io/examples/timeseries/timeseries_classification_transformer/)
 - [Keras weather forecasting example](https://keras.io/examples/timeseries/timeseries_weather_forecasting/)
-- FordA dataset via the repository linked in the Transformer notebook; Jena Climate dataset via the official Keras example.
+- [FordA dataset — UCR Time Series Archive](https://www.timeseriesclassification.com/)
