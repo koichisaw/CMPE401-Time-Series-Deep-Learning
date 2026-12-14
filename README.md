@@ -37,7 +37,7 @@ The official Jena Climate example uses a 32-unit LSTM and a dense scalar output 
 
 These errors are in standardized temperature units (MSE in squared units), not degrees Celsius. No independent test metric is reported. Classification accuracy and forecasting MSE cannot be compared directly.
 
-## Reflection (draft for student review)
+## Reflection
 The LSTM was easier for me to interpret because it processes sequential observations through a recurrent hidden state and produces a single forecast. The Transformer required more attention to tensor dimensions, attention heads, residual connections and pooling. The experiments taught me that increasing model complexity does not necessarily improve performance: fewer blocks gave the best validation loss, while smaller heads reduced computational cost without an observed accuracy penalty.
 
 ## Limitations
