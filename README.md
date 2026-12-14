@@ -1,15 +1,17 @@
 # CMPE 401 — Instructor-defined Project 2: Time Series
 
-## Individual Contributions
-
-- **Koichi Saw:** Completed the Transformer-based time-series classification component, including model implementation, architecture modifications, training, and performance evaluation.
-- **Arthur Shen:** Completed the LSTM-based temperature forecasting component, including data preparation, model training, evaluation, and interpretation of forecasting results.
+**Koichi Saw and Arthur Shen**
 
 ## Objective
 Compare a Transformer for FordA binary time-series classification with an LSTM for Jena Climate temperature forecasting, and investigate three controlled Transformer architecture changes.
 
 ## Methods
 FordA contains 3,601 training and 1,320 test sequences, each with 500 time points and one feature. Labels were mapped to 0 and 1. The modified pooling uses `channels_first` on a (batch, 500, 1) tensor, effectively retaining the 500 time points rather than averaging them. The four controlled runs used the same shuffled data within the session, 20% validation split, Adam (0.0001), batch size 64, maximum 20 epochs, early stopping (patience 5), four attention heads, feed-forward dimension 4, and a 128-unit MLP with dropout 0.4. Each model was initialized separately with seed 42. The initial data permutation was not seeded, so exact reproduction across sessions is not guaranteed.
+
+## Individual Contributions
+
+- **Koichi Saw:** Completed the Transformer-based time-series classification component, including model implementation, architecture modifications, training, and performance evaluation.
+- **Arthur Shen:** Completed the LSTM-based temperature forecasting component, including data preparation, model training, evaluation, and interpretation of forecasting results.
 
 ## Transformer results
 | Model | Blocks | Head size | Encoder dropout | Parameters | Test accuracy | Macro F1 | Best validation loss | Training seconds |
