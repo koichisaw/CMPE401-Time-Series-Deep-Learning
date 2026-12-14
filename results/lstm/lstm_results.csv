@@ -1,0 +1,2 @@
+Model,Dataset,Epochs,Validation_MSE,Validation_MAE,Validation_RMSE,Parameters
+LSTM Baseline,Jena Climate,10,0.12670880556106567,0.2802787125110626,0.35596180351417717,5153
