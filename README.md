@@ -43,7 +43,10 @@ The official Jena Climate example uses a 32-unit LSTM and a dense scalar output 
 These errors are in standardized temperature units (MSE in squared units), not degrees Celsius. No independent test metric is reported. Classification accuracy and forecasting MSE cannot be compared directly.
 
 ## Reflection
-The LSTM was easier for me to interpret because it processes sequential observations through a recurrent hidden state and produces a single forecast. The Transformer required more attention to tensor dimensions, attention heads, residual connections and pooling. The experiments taught me that increasing model complexity does not necessarily improve performance: fewer blocks gave the best validation loss, while smaller heads reduced computational cost without an observed accuracy penalty.
+
+The LSTM was easier to interpret because it processes sequential observations through a recurrent hidden state and produces a single forecast. The Transformer required more attention to tensor dimensions, attention heads, residual connections, and pooling.
+
+The experiments demonstrated that increasing model complexity does not necessarily improve performance. Fewer blocks produced the lowest validation loss, while smaller attention heads reduced computational cost without an observed accuracy penalty.
 
 ## Limitations
 The Transformer encoder normalizes a singleton feature axis, which can suppress input-dependent branch information; the experiments do not establish that attention itself drives classification. A future experiment could project inputs to a multi-feature embedding and introduce positional information. The test set was evaluated repeatedly during exploration, so results should not be described as an untouched final test. All four benchmark runs reached 20 epochs; longer training and repeated seeds could change conclusions. Timing is hardware-dependent. Saved models and CSV files were packaged from the original runs, not independently retrained.
