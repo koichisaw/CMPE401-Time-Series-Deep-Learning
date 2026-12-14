@@ -1,6 +1,9 @@
 # CMPE 401 — Instructor-defined Project 2: Time Series
 
-Koichi Saw and Arthur Shen| University of British Columbia Okanagan
+## Individual Contributions
+
+- **Koichi Saw:** Completed the Transformer-based time-series classification component, including model implementation, architecture modifications, training, and performance evaluation.
+- **Arthur Shen:** Completed the LSTM-based temperature forecasting component, including data preparation, model training, evaluation, and interpretation of forecasting results.
 
 ## Objective
 Compare a Transformer for FordA binary time-series classification with an LSTM for Jena Climate temperature forecasting, and investigate three controlled Transformer architecture changes.
