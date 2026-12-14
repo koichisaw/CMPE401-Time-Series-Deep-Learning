@@ -1,6 +1,6 @@
 # CMPE 401 — Instructor-defined Project 2: Time Series
 
-Koichi Saw | University of British Columbia Okanagan
+Koichi Saw and Arthur Shen| University of British Columbia Okanagan
 
 ## Objective
 Compare a Transformer for FordA binary time-series classification with an LSTM for Jena Climate temperature forecasting, and investigate three controlled Transformer architecture changes.
